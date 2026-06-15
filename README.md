@@ -12,4 +12,4 @@ L'application fonctionne selon le pipeline de données suivant :
 3. **Machine Learning :** Entraînement d'un classifieur XGBoost (Précision : ~50% sur 3 issues, largement supérieur au hasard de 33%).
 
 ## 🚀 Tester l'application
-L'interface utilisateur est disponible en direct ici : 
+L'interface utilisateur est disponible en direct ici : https://huggingface.co/spaces/lynahamadou/world-cup-2026-predictor
