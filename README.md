@@ -12,4 +12,4 @@ L'application fonctionne selon le pipeline de données suivant :
 3. **Machine Learning :** Entraînement d'un classifieur XGBoost (Précision : ~50% sur 3 issues, largement supérieur au hasard de 33%).
 
 ## 🚀 Tester l'application
-L'interface utilisateur est disponible en direct ici : **[INSÈRE ICI LE LIEN DE TON APPLICATION HUGGING FACE]**
+L'interface utilisateur est disponible en direct ici : 
